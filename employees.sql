@@ -125,3 +125,7 @@ source test_db/load_salaries2.dump ;
 source test_db/load_salaries3.dump ;
 
 source test_db/show_elapsed.sql ;
+
+-- Changer la colonne gender pour ajouter Autre
+ALTER TABLE employees 
+MODIFY COLUMN gender ENUM('M', 'F', 'Autre') NOT NULL;
